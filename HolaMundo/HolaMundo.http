@@ -1,0 +1,6 @@
+@HolaMundo_HostAddress = http://localhost:5080
+
+GET {{HolaMundo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

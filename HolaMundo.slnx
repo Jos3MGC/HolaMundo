@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HolaMundo/HolaMundo.csproj" />
+  <Project Path="Pizzas.Api/Pizzas.Api.csproj" Id="013fb566-5766-48d5-8337-2e759505ad87" />
+  <Project Path="Productos.Api/Productos.Api.csproj" Id="cc7a1918-a3d5-4a14-bb68-87656654e2e5" />
+  <Project Path="Saludos/Saludos.csproj" />
+</Solution>
